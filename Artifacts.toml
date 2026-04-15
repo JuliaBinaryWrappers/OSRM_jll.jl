@@ -1,158 +1,158 @@
 [[OSRM]]
 arch = "aarch64"
-git-tree-sha1 = "dfe3562cfcca9f0c281897da26f25d6d7d6dd521"
+git-tree-sha1 = "6173c7df2bbbae8e37090f0be757057bb01c5783"
 os = "macos"
 
     [[OSRM.download]]
-    sha256 = "d5e077bf1884b1e96dec80d97a7d3e7cc5e9c8627b0da8800c6975dbacfbd333"
-    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v6.0.0+0/OSRM.v6.0.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "072154d97c4c581378c5a736825a8c8a6e8f32f0de7b9e2ee169d2006e78e68f"
+    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v26.4.0+0/OSRM.v26.4.0.aarch64-apple-darwin.tar.gz"
 [[OSRM]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f7eec3634e87bba09859b270e66fd7c753998f18"
+git-tree-sha1 = "19f0adc8b75209865fd9bffe6334899bcf03a9e1"
 libc = "glibc"
 os = "linux"
 
     [[OSRM.download]]
-    sha256 = "70f7c466792b3e49e68da6e7365359a98a127d025eb2b77eebb0e54e88aa57e0"
-    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v6.0.0+0/OSRM.v6.0.0.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "c5ba034ee15edd72514d4e90557723eadb45e8953b612db2fc7e55ad67e13cf6"
+    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v26.4.0+0/OSRM.v26.4.0.aarch64-linux-gnu-cxx11.tar.gz"
 [[OSRM]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a45da0e4f94a7fcc567de087963d77e10b585d67"
+git-tree-sha1 = "1158cdc1b30f055306e00199b60abe052ef933c3"
 libc = "musl"
 os = "linux"
 
     [[OSRM.download]]
-    sha256 = "81053b1a3839253630b718b54a47e4ca40ca24cbbcdd142f0e2541e7895338c4"
-    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v6.0.0+0/OSRM.v6.0.0.aarch64-linux-musl-cxx11.tar.gz"
+    sha256 = "5f742ddbdd641a1bd6f72dd750272e7ec9f8ba86c9ea66e570d61649545a79bf"
+    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v26.4.0+0/OSRM.v26.4.0.aarch64-linux-musl-cxx11.tar.gz"
 [[OSRM]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b935324bf0dfbb7a0335175ccd87a2d15270c86c"
+git-tree-sha1 = "bb662782533cb52e68e5c75f1f25cb0872ecdb75"
 libc = "glibc"
 os = "linux"
 
     [[OSRM.download]]
-    sha256 = "48ce0889835577edd670174da8059c6f7c3b9581e11ebe2daf474d77ce405ec7"
-    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v6.0.0+0/OSRM.v6.0.0.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "5dde4462458347bf3fb09ac9ca04de0ab416de45918fc2fbb3b9da4561ffc3e4"
+    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v26.4.0+0/OSRM.v26.4.0.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[OSRM]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b2a4a8e4549e76f14b7f4c1bae9667373e928ca6"
+git-tree-sha1 = "8f0d6a927fdd79f6f737ceda6161ccabb56410e0"
 libc = "musl"
 os = "linux"
 
     [[OSRM.download]]
-    sha256 = "f1a16e2c6b9b373737a1c8f3b8d9f5a2eaefc9270b3653ed99c6ec1c83e0847e"
-    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v6.0.0+0/OSRM.v6.0.0.armv6l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "5b4b574a2f704168551d20ddd459ccef0f51f0fc7e856bcd08ba2ed24f012bcd"
+    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v26.4.0+0/OSRM.v26.4.0.armv6l-linux-musleabihf-cxx11.tar.gz"
 [[OSRM]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3edbc096942848ee3f815f462c59f5de399b3901"
+git-tree-sha1 = "237838b3e3b208be8fb7f89728512040a223b58d"
 libc = "glibc"
 os = "linux"
 
     [[OSRM.download]]
-    sha256 = "1cf6c2478a22ab2344292471d2bb59d761bb2c2bdc33a57a9b4101c5743ad2f8"
-    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v6.0.0+0/OSRM.v6.0.0.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "85701026e288e9acb14e3438d74ea8f2edf5defb68ed59cd1842418fc5738132"
+    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v26.4.0+0/OSRM.v26.4.0.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[OSRM]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e0fafa09a0878c81fb484676754e192a93b1ecc9"
+git-tree-sha1 = "c865e832d15f36f78298fe490fbc749558f48b17"
 libc = "musl"
 os = "linux"
 
     [[OSRM.download]]
-    sha256 = "e8c5e8b444b21263d9a9936565d54c813040159f1a943f88fd1736414fd01d41"
-    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v6.0.0+0/OSRM.v6.0.0.armv7l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "00d5c766d559b89d8e873e57b3b8b44f443c09362b345e46bc1b99af4be4daeb"
+    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v26.4.0+0/OSRM.v26.4.0.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[OSRM]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1111511bb6e25effe931b1340933c025311a9325"
+git-tree-sha1 = "40442404ec6a6022677ddb0d86153bf6e75a6460"
 libc = "glibc"
 os = "linux"
 
     [[OSRM.download]]
-    sha256 = "cd8c98ccdae61073e2ed99fb11d260e7dba617097b42cf18b40e94c8beff6668"
-    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v6.0.0+0/OSRM.v6.0.0.i686-linux-gnu-cxx11.tar.gz"
+    sha256 = "0216e00f774ed966335506d8b91f5850d4f5d5bb8e984c9f7619ea029ceda548"
+    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v26.4.0+0/OSRM.v26.4.0.i686-linux-gnu-cxx11.tar.gz"
 [[OSRM]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "de3474015df0c30dccca2cf9f1a68b769c5fbe7d"
+git-tree-sha1 = "74b304391fd2e0421eb9d1f5870aa84a32f78561"
 libc = "musl"
 os = "linux"
 
     [[OSRM.download]]
-    sha256 = "4bf0b5949c1419e7d7255301be3e9d4824dd3d39033e21cf606d8bff9396caa4"
-    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v6.0.0+0/OSRM.v6.0.0.i686-linux-musl-cxx11.tar.gz"
+    sha256 = "fc1f150572ae001538af643758ab6d05f54612ffb87559363611728e255db483"
+    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v26.4.0+0/OSRM.v26.4.0.i686-linux-musl-cxx11.tar.gz"
 [[OSRM]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "97e15bc9ee209e534c7b7308b336909ac845e9c3"
+git-tree-sha1 = "5339596619832e68c4be2412c680367189563686"
 os = "windows"
 
     [[OSRM.download]]
-    sha256 = "2d07b184dc3175888c3420dd7eb49972d3b2678ef08421157f7a2087839dfe73"
-    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v6.0.0+0/OSRM.v6.0.0.i686-w64-mingw32-cxx11.tar.gz"
+    sha256 = "0a22935c2ae4fd63f33d71e176b5de9cf4ce9c73d155f7c800a17903390b9852"
+    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v26.4.0+0/OSRM.v26.4.0.i686-w64-mingw32-cxx11.tar.gz"
 [[OSRM]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ffcf1b7eb22adf5e281581a7b921c3a175a1bf8e"
+git-tree-sha1 = "c53ce321bf1edd57030dfa1816973dafdec49ce9"
 libc = "glibc"
 os = "linux"
 
     [[OSRM.download]]
-    sha256 = "2c4a53b56adb62b209ef9694b880019b2d18d62c83f653d9dc682a61ed723fab"
-    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v6.0.0+0/OSRM.v6.0.0.powerpc64le-linux-gnu-cxx11.tar.gz"
+    sha256 = "5b8d954fa0e346945b8f243f44b2fb3bea7214942ed427c2f598b6b3a33607be"
+    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v26.4.0+0/OSRM.v26.4.0.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[OSRM]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a53e54957d4e46c573b69761008756dc7e2148e3"
+git-tree-sha1 = "d149ee71464a35d5b7bbab12d43d85a2f08518f5"
 libc = "glibc"
 os = "linux"
 
     [[OSRM.download]]
-    sha256 = "7dd9538b1b1ff73e84ff1fabacaa2e8493f1c8f33b6a51d1b96ea75493c7efeb"
-    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v6.0.0+0/OSRM.v6.0.0.riscv64-linux-gnu-cxx11.tar.gz"
+    sha256 = "f0e82894154909d235974f92d785c0d8cd918304a9acbbd829f6fc269b480019"
+    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v26.4.0+0/OSRM.v26.4.0.riscv64-linux-gnu-cxx11.tar.gz"
 [[OSRM]]
 arch = "x86_64"
-git-tree-sha1 = "d047ec0df3641ff6ce05cfb2d8e29c916b1ad332"
+git-tree-sha1 = "d4e62e389297f710b4c48f0e583249bb8928aa35"
 os = "macos"
 
     [[OSRM.download]]
-    sha256 = "b8a2bc8eb12038bd0fdda988fd00256ecdddb486df3fd996af353d75dc6a68cb"
-    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v6.0.0+0/OSRM.v6.0.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "9fd914c8aaebfba4adb5a5f62d9bec30341212dc9fd12f3fbff46623a1bb3610"
+    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v26.4.0+0/OSRM.v26.4.0.x86_64-apple-darwin.tar.gz"
 [[OSRM]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "267ceef86ec877f4ad6041cbeba9ea276a994008"
+git-tree-sha1 = "56ae55afea5a04e956cefa04ff3b50c6c4cd81ee"
 libc = "glibc"
 os = "linux"
 
     [[OSRM.download]]
-    sha256 = "0f4c43a63ee6a913cb8010558eb50927fb731eb0974e7e4a331463e60c4f59a7"
-    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v6.0.0+0/OSRM.v6.0.0.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "da228640468526b7ddb1a1944a03b48a2b7380f81027e77bf566bf083c6c2e15"
+    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v26.4.0+0/OSRM.v26.4.0.x86_64-linux-gnu-cxx11.tar.gz"
 [[OSRM]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4adefc8d8ee923e3b7e8714532dea2276776db55"
+git-tree-sha1 = "b7e9cee73998bdcd323cd1b05d2c736c9f1e3c55"
 libc = "musl"
 os = "linux"
 
     [[OSRM.download]]
-    sha256 = "d9347d40f1bd22b734c87b06e2b205e81eebacecac6cb86cd2067044e421131e"
-    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v6.0.0+0/OSRM.v6.0.0.x86_64-linux-musl-cxx11.tar.gz"
+    sha256 = "c10175a57f9d596ebd985cbaa0358f252b0212626587d1cc9db56aec83e30a8a"
+    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v26.4.0+0/OSRM.v26.4.0.x86_64-linux-musl-cxx11.tar.gz"
 [[OSRM]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e556701fcdae8dc6eafbd5e750c6ace06c86bccc"
+git-tree-sha1 = "350278d2684d9f9b78e23edcc627382238a8c139"
 os = "windows"
 
     [[OSRM.download]]
-    sha256 = "a62e2a66630fba50831b191d53dde051c7b843f7a28d02befb4d2cef4c913345"
-    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v6.0.0+0/OSRM.v6.0.0.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "788141216dc7c3a5e77934c65066cdbcc3d00c4ddd0793f05603738f30a3efa1"
+    url = "https://github.com/JuliaBinaryWrappers/OSRM_jll.jl/releases/download/OSRM-v26.4.0+0/OSRM.v26.4.0.x86_64-w64-mingw32-cxx11.tar.gz"
